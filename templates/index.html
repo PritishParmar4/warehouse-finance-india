@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An India-focused research resource on warehouse receipt finance, e-NWRs, RBI policy, WDRA, AIF, risks and market data.">
+  <title>Warehouse Finance India | Research & Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="topline"><span>INDIA • RESEARCH SNAPSHOT</span><span>Research review: 26 November 2026</span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Warehouse Finance India home"><span class="brand-mark">W</span><span>WAREHOUSE<br><b>FINANCE INDIA</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#explainer">The model</a><a href="#market">Market data</a><a href="#policy">Policy</a><a href="#risk">Risks</a><a href="#sources">Sources</a>
+      <a class="nav-admin" href="/admin">Data admin ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> WORKING CAPITAL FROM STORED INVENTORY</div>
+        <h1>Finance what<br>you <em>already own.</em></h1>
+        <p class="hero-lede">Warehouse receipt finance turns eligible stored goods into collateral—helping Indian farmers, FPOs, traders and businesses access liquidity without rushing to sell inventory.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#explainer">Explore the model <span>↘</span></a><a class="text-link" href="#market">See the Indian data <span>→</span></a></div>
+        <div class="hero-note"><span class="note-line"></span> A research-led view of agricultural and industrial inventory finance in India.</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a warehouse and stored inventory">
+        <div class="art-label art-label-top">STOCK → RECEIPT → CREDIT</div>
+        <svg viewBox="0 0 640 475" role="img" aria-label="Warehouse, stored goods and a digital warehouse receipt illustration">
+          <defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#d9dfcf" stroke-width="1"/></pattern></defs>
+          <rect x="28" y="40" width="575" height="393" rx="22" fill="url(#grid)"/>
+          <path d="M102 187 L310 80 L520 187" fill="#dce9c7" stroke="#18342b" stroke-width="5" stroke-linejoin="round"/>
+          <rect x="128" y="184" width="365" height="210" rx="7" fill="#f4efc1" stroke="#18342b" stroke-width="5"/>
+          <path d="M105 184H516" stroke="#18342b" stroke-width="8"/>
+          <rect x="164" y="219" width="118" height="175" fill="#d1dd9d" stroke="#18342b" stroke-width="4"/>
+          <rect x="299" y="219" width="160" height="175" fill="#f9f7e6" stroke="#18342b" stroke-width="4"/>
+          <path d="M185 250h76M185 276h76M185 302h76M185 328h76" stroke="#80945a" stroke-width="6" stroke-linecap="round"/>
+          <g fill="#d9b45d" stroke="#18342b" stroke-width="3"><rect x="318" y="335" width="122" height="43" rx="4"/><rect x="326" y="291" width="106" height="42" rx="4"/><rect x="337" y="250" width="84" height="37" rx="4"/></g>
+          <g fill="#18342b"><circle cx="373" cy="267" r="3"/><circle cx="386" cy="267" r="3"/><circle cx="399" cy="267" r="3"/></g>
+          <rect x="392" y="42" width="188" height="113" rx="13" fill="#18342b"/>
+          <rect x="408" y="57" width="156" height="83" rx="8" fill="#f6f3ae"/>
+          <path d="M425 80h55M425 94h111M425 108h75" stroke="#18342b" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="532" cy="112" r="12" fill="#9ebd48" stroke="#18342b" stroke-width="3"/>
+          <path d="M488 174L535 158" stroke="#18342b" stroke-width="3" stroke-dasharray="5 6"/>
+          <rect x="43" y="300" width="121" height="70" rx="12" fill="#f7f5e6" stroke="#18342b" stroke-width="3" transform="rotate(-8 43 300)"/>
+          <text x="63" y="326" font-size="11" font-weight="700" fill="#18342b" transform="rotate(-8 63 326)">e-NWR</text>
+          <path d="M60 340h65M60 351h49" stroke="#76816a" stroke-width="3" transform="rotate(-8 60 340)"/>
+          <path d="M164 275H135" stroke="#18342b" stroke-width="3" stroke-dasharray="5 5"/>
+          <circle cx="142" cy="275" r="6" fill="#c5d752" stroke="#18342b" stroke-width="2"/>
+          <rect x="472" y="272" width="92" height="92" rx="18" fill="#c5d752" stroke="#18342b" stroke-width="4"/>
+          <path d="M499 318l16 15 25-31" fill="none" stroke="#18342b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="488" y="389" font-size="12" font-weight="700" fill="#18342b">PLEDGED STOCK</text>
+        </svg>
+        <div class="art-tag">INVENTORY-BACKED CREDIT</div>
+      </div>
+    </section>
+
+    <section class="quick-stats section-wrap" aria-label="Key Indian warehouse finance indicators">
+      <div class="stat-intro"><span class="eyebrow">THE NUMBERS</span><strong>Evidence over<br>assumptions.</strong><small>Each figure carries a period and source.</small></div>
+      <article class="stat-card stat-feature"><span class="stat-overline">FY 2024–25</span><strong id="heroPledge">₹4,272 Cr</strong><span>Annual pledge finance against e-NWRs</span><a href="#market">View trend ↘</a></article>
+      <article class="stat-card"><span class="stat-overline">RBI PSL • INDIVIDUAL FARMER</span><strong id="heroRbi">₹90 lakh</strong><span>Ceiling against NWR/e-NWR, up to 12 months</span><a href="#policy">Read the rule ↘</a></article>
+      <article class="stat-card"><span class="stat-overline">AIF • 10 JUL 2026</span><strong id="heroWarehouses">18,776</strong><span>Warehouse projects sanctioned under AIF</span><a href="#infrastructure">AIF context ↘</a></article>
+    </section>
+
+    <section class="section-wrap intro-section" id="explainer">
+      <div class="section-heading"><div><span class="eyebrow">01 / THE CONCEPT</span><h2>Inventory becomes<br><em>bankable collateral.</em></h2></div><p>Warehouse receipt financing (WRF) is a short-term credit structure. A borrower stores eligible goods in a warehouse, receives a document evidencing the stock, and pledges that receipt to a lender to raise working capital.</p></div>
+      <div class="definition-grid">
+        <div class="definition-main"><div class="number-stamp">WRF</div><h3>Why it matters</h3><p>Farmers may need cash soon after harvest, when local supply is high and prices can be weak. A trader or processor may need working capital while raw material sits in controlled storage. WRF can separate the timing of a cash need from the timing of a sale—subject to storage charges, market risk, lender appraisal and legal enforceability.</p></div>
+        <div class="definition-side"><div class="mini-icon">01</div><h4>Not a land mortgage</h4><p>The security is the stored commodity and the rights represented by the receipt—not necessarily immovable property.</p><div class="mini-icon">02</div><h4>Not an automatic loan</h4><p>The bank still checks title, quality, marketability, price risk, warehouse controls and repayment capacity.</p></div>
+      </div>
+      <div class="process-head"><div><span class="eyebrow">THE TRANSACTION</span><h3>From godown to working capital</h3></div><span class="process-aside">A simplified e-NWR-backed flow</span></div>
+      <div class="process-grid">
+        <article class="process-step"><span>01</span><div class="process-symbol">▦</div><h4>Deposit goods</h4><p>Eligible stock is deposited at a suitable warehouse and checked for quantity, grade and condition.</p></article>
+        <article class="process-step"><span>02</span><div class="process-symbol">▤</div><h4>Issue e-NWR</h4><p>A WDRA-registered warehouse issues the electronic negotiable receipt through a registered repository.</p></article>
+        <article class="process-step"><span>03</span><div class="process-symbol">⇥</div><h4>Pledge receipt</h4><p>The depositor pledges or creates the agreed security interest over the receipt in favour of the lender.</p></article>
+        <article class="process-step"><span>04</span><div class="process-symbol">₹</div><h4>Credit appraisal</h4><p>The lender values stock, applies a margin/haircut, checks controls and disburses the approved facility.</p></article>
+        <article class="process-step"><span>05</span><div class="process-symbol">↗</div><h4>Repay or enforce</h4><p>After settlement, the receipt is released and goods can be withdrawn; default follows loan and legal documents.</p></article>
+      </div>
+      <div class="important-note"><b>Important:</b> RBI specifies priority-sector classification ceilings for certain agricultural loans against warehouse receipts. It does <u>not</u> prescribe one universal 50–75% loan-to-value ratio for every commodity or borrower.</div>
+    </section>
+
+    <section class="market-section" id="market">
+      <div class="section-wrap">
+        <div class="section-heading light-heading"><div><span class="eyebrow">02 / MARKET ACTIVITY</span><h2>e-NWR pledge finance<br><em>is scaling up.</em></h2></div><p>The annual amount of pledge finance extended against electronic Negotiable Warehouse Receipts has risen from ₹731 crore in FY 2020–21 to ₹4,272 crore in FY 2024–25.</p></div>
+        <div class="chart-panel">
+          <div class="chart-caption"><div><b>Annual pledge finance extended</b><span>₹ crore • Financial year</span></div><span class="chart-source">Source: WDRA annual-report series, via Dataful</span></div>
+          <div id="pledgeChart" class="chart-area" role="img" aria-label="Bar chart of annual pledge finance against electronic warehouse receipts"></div>
+          <div class="chart-foot"><span>Annual flow, not outstanding loan balance.</span><span id="chartRange">FY 2020–21 to FY 2024–25</span></div>
+        </div>
+        <div class="market-facts" id="wdraFacts">
+          <article><span class="fact-label">FY 2024–25 TO 31 DEC 2024</span><strong id="wdraReceipts">45,539</strong><p>eNWRs issued</p><small>Partial-year data in DFPD Annual Report 2024–25</small></article>
+          <article><span class="fact-label">FY 2024–25 TO 31 DEC 2024</span><strong id="wdraLoans">₹3,003.27 Cr</strong><p>Loans against eNWR</p><small>Partial-year data in DFPD Annual Report 2024–25</small></article>
+          <article><span class="fact-label">FY 2024–25 TO 31 DEC 2024</span><strong id="wdraRegistrations">1,086</strong><p>Warehouses registered</p><small>Partial-year flow; not cumulative stock</small></article>
+          <article><span class="fact-label">FY 2024–25 TO 31 DEC 2024</span><strong id="wdraCommodity">9.35 LMT</strong><p>Commodity deposits</p><small>Quantity deposited against eNWRs</small></article>
+        </div>
+        <p class="data-caveat">The DFPD annual report presents the FY 2024–25 figures above only up to 31 December 2024. The ₹4,272 crore series value is the full-year FY 2024–25 annual pledge-finance figure from the WDRA annual-report dataset catalogue.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap policy-section" id="policy">
+      <div class="section-heading"><div><span class="eyebrow">03 / REGULATORY FRAMEWORK</span><h2>Policy sets the rails.<br><em>Lenders make the call.</em></h2></div><p>India’s WRF ecosystem combines warehouse regulation, electronic receipt infrastructure, bank credit policy and government support for post-harvest assets. These mechanisms serve related—but different—purposes.</p></div>
+      <div class="policy-layout">
+        <div class="policy-main">
+          <div class="policy-title"><span class="pill">RBI • PSL DIRECTIONS 2025</span><h3>Eligible agricultural loans against warehouse receipts</h3><p>Updated 11 September 2026. The thresholds below apply to Priority Sector Lending classification, subject to borrower type, agricultural produce and tenor conditions.</p></div>
+          <div class="limit-table-wrap"><table class="limit-table"><thead><tr><th>Borrower category</th><th>NWR / e-NWR</th><th>Other warehouse receipts</th><th>Tenor</th></tr></thead><tbody>
+            <tr><td><b>Individual farmers</b></td><td><strong id="limitIndEnwr">₹90 lakh</strong></td><td id="limitIndOther">₹60 lakh</td><td>Up to 12 months</td></tr>
+            <tr><td><b>Eligible corporate farmers / FPOs / FPCs / specified entities</b></td><td><strong id="limitFpoEnwr">₹4 crore</strong></td><td id="limitFpoOther">₹2.5 crore</td><td>Up to 12 months</td></tr>
+          </tbody></table></div>
+          <p class="fineprint">These are PSL thresholds, not the maximum collateral value, a guaranteed sanction, an interest rate or a loan-to-value ratio. Borrower eligibility and the exact RBI paragraph must be checked before classifying a facility.</p>
+        </div>
+        <aside class="wdra-card"><div class="wdra-emblem">WDRA</div><span class="eyebrow">THE WAREHOUSE REGULATOR</span><h3>Trust starts<br>at the warehouse.</h3><p>The Warehousing Development and Regulatory Authority was set up under the Warehousing (Development and Regulation) Act, 2007. It registers warehouses that issue NWRs, promotes the receipt system and supports oversight of warehouse operations and stock quality.</p><a href="https://dfpd.gov.in/warehousing-development-regulatory-authority/en" target="_blank" rel="noopener">WDRA overview ↗</a></aside>
+      </div>
+      <div class="ecosystem-grid">
+        <article><span class="eco-index">01</span><h4>RBI</h4><p>Defines bank priority-sector lending categories and conditions. PSL classification does not force a bank to approve a loan.</p><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx/NotificationUser.aspx?Id=12799" target="_blank" rel="noopener">2025 PSL Directions ↗</a></article>
+        <article><span class="eco-index">02</span><h4>WDRA</h4><p>Registers eligible warehouses and regulates the NWR/e-NWR system under the 2007 Act and related rules.</p><a href="https://www.indiacode.nic.in/bitstream/123456789/2020/1/a2007-37.pdf" target="_blank" rel="noopener">Read the 2007 Act ↗</a></article>
+        <article><span class="eco-index">03</span><h4>e-NWR repositories</h4><p>Electronic repositories create and manage e-NWRs and support pledge, transfer and related records.</p><a href="https://dfpd.gov.in/WriteReadData/NotificationUploadDocuments/1_360_1_WDandRA_Electronic_Negotiable_Warehouse_Receipts_Regulations_2017.pdf" target="_blank" rel="noopener">e-NWR Regulations ↗</a></article>
+        <article><span class="eco-index">04</span><h4>Banks & NBFCs</h4><p>Appraise borrower, commodity, warehouse, price risk and documentation; define margin, tenor, monitoring and repayment terms.</p><span class="no-link-note">Terms vary by lender and facility.</span></article>
+        <article><span class="eco-index">05</span><h4>NABARD</h4><p>Supports rural credit and infrastructure through refinance, development initiatives and research. It is not a universal guarantor of every WRF loan.</p><a href="https://www.nabard.org/" target="_blank" rel="noopener">NABARD ↗</a></article>
+      </div>
+    </section>
+
+    <section class="infrastructure-section" id="infrastructure">
+      <div class="section-wrap">
+        <div class="section-heading light-heading"><div><span class="eyebrow">04 / INFRASTRUCTURE FINANCE</span><h2>AIF builds the storage base.<br><em>WRF finances the stock.</em></h2></div><p>Do not confuse an infrastructure loan to build or modernise a warehouse with a working-capital loan raised by pledging goods already stored inside it.</p></div>
+        <div class="aif-banner"><div class="aif-big"><span>AGRICULTURE INFRASTRUCTURE FUND</span><strong id="aifLoanSanction">₹92,570.63 Cr</strong><small>Loan amount sanctioned as at 10 July 2026</small></div><div class="aif-quote">AIF supports medium- and long-term financing for eligible post-harvest infrastructure, including warehouses, silos, cold stores, assaying, sorting and grading units.</div></div>
+        <div class="aif-stats">
+          <article><strong id="aifProjects">2,05,960</strong><span>Projects sanctioned</span></article>
+          <article><strong id="aifWarehouses">18,776</strong><span>Warehouse projects</span></article>
+          <article><strong id="aifInvestment">₹1,60,023.34 Cr</strong><span>Investment mobilised</span></article>
+          <article><strong id="aifSubvention">3%</strong><span>Annual interest subvention, subject to scheme conditions</span></article>
+        </div>
+        <div class="aif-clarifier"><b>Scheme terms:</b> Eligible loans can receive 3 percentage points of interest subvention for up to 7 years, subject to scheme rules; eligible credit guarantee support applies to loans up to <strong id="aifSubventionCap">₹2 Cr</strong>. The scheme lending-rate ceiling is <strong id="aifRateCap">9%</strong> per annum. <b>How to read the totals:</b> AIF figures cover multiple asset types; warehouse projects are only a subset. AIF finances infrastructure, not the farmer’s stock pledge loan.</div>
+        <div class="aif-footer"><span>Parliamentary answer • 21 July 2026</span><a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS29_6ofONC.pdf" target="_blank" rel="noopener">Read Lok Sabha answer ↗</a><a href="https://agriinfra.dac.gov.in/Content/DocAttachment/FINALSchemeGuidelinesAIF.pdf" target="_blank" rel="noopener">AIF scheme guidelines ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section-wrap market-link-section">
+      <div class="section-heading"><div><span class="eyebrow">05 / MARKET ACCESS</span><h2>Storage is more powerful<br><em>when it connects to a market.</em></h2></div><p>e-NAM enables online trade of e-NWR lots from WDRA-accredited warehouses that are notified as market areas. This can let a depositor offer stored produce for sale without first moving it to a mandi.</p></div>
+      <div class="market-link-grid">
+        <div class="market-link-steps">
+          <div><span>1</span><p><b>Store & receipt</b>Warehouse receives stock and the repository holds the electronic receipt record.</p></div>
+          <div><span>2</span><p><b>Create an e-NAM lot</b>Warehouse/repository data is used to list the eNWR-backed commodity lot.</p></div>
+          <div><span>3</span><p><b>Bid & settle</b>Traders bid; sale documentation and payment are completed through the platform workflow.</p></div>
+          <div><span>4</span><p><b>Transfer ownership</b>After the required consent and settlement, ownership is updated in the repository.</p></div>
+        </div>
+        <div class="market-platform"><div class="market-platform-top"><span class="pill">e-NAM • MAR 2026</span><span class="platform-logo">e<span>NAM</span></span></div><strong id="enamMandiCount">1,656</strong><h3>mandis integrated</h3><p>Across 23 States and 4 Union Territories by March 2026.</p><div class="platform-rule"></div><strong id="enamFarmers">1.80 Cr+</strong><p>Farmers registered on the platform.</p><a href="https://www.enam.gov.in/web/enwr-trade" target="_blank" rel="noopener">eNWR trade workflow ↗</a></div>
+      </div>
+    </section>
+
+    <section class="comparison-section">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="eyebrow">06 / TWO USE CASES</span><h2>Agricultural and industrial<br><em>inventory are not identical.</em></h2></div><p>The collateral logic is similar, but the inventory characteristics, marketability, documentation and applicable regulatory route can differ substantially.</p></div>
+        <div class="comparison-grid">
+          <article class="comparison-card agri-card"><div class="comparison-icon">01</div><span class="pill">AGRICULTURAL WRF</span><h3>Bulk commodities.<br>Seasonal liquidity.</h3><p>Typically involves standardised lots of crops stored after harvest, with grading and quality parameters. Credit can help the farmer or aggregator avoid a forced sale and choose a later selling date—provided the expected price benefit exceeds financing and storage costs.</p><div class="commodity-tags"><span>Wheat</span><span>Rice</span><span>Oilseeds</span><span>Pulses</span><span>Cotton</span></div></article>
+          <article class="comparison-card industrial-card"><div class="comparison-icon">02</div><span class="pill">INDUSTRIAL INVENTORY FINANCE</span><h3>Identifiable stock.<br>Custody matters.</h3><p>May involve raw materials, components or finished goods held for a production or distribution cycle. Lenders need reliable ownership records, SKU/batch identification, stock ageing, insurance, warehouse controls and a route to liquidate or redirect goods.</p><div class="commodity-tags"><span>Metals</span><span>Edible oils</span><span>Packaged goods</span><span>Industrial inputs</span></div></article>
+        </div>
+        <div class="industrial-caveat"><b>Regulatory boundary:</b> Do not assume all industrial SKUs qualify for WDRA e-NWR issuance or the agricultural PSL treatment. Eligibility depends on the commodity, notification, warehouse, receipt structure and lender policy. A broader inventory-backed facility may be legally and operationally different from agricultural WRF.</div>
+      </div>
+    </section>
+
+    <section class="section-wrap maharashtra-section">
+      <div class="section-heading"><div><span class="eyebrow">07 / MAHARASHTRA LENS</span><h2>A local study highlights<br><em>the adoption gap.</em></h2></div><p>NABARD’s Maharashtra-focused report (June 2018) discusses warehouse receipt financing as a route to better post-harvest liquidity and proposes changes to storage, pricing and market linkages.</p></div>
+      <div class="maharashtra-panel">
+        <div class="maha-number"><span>HISTORICAL NABARD ESTIMATE • 2018</span><strong id="mahaWrf">₹4,000 Cr</strong><small>Estimated size of WRF in Maharashtra</small></div>
+        <div class="maha-detail"><p>The same report cited approximately <strong id="mahaProduction">₹40,000 Cr</strong> in annual grains and oilseeds production value and observed that none of the farmers in the surveyed districts had used WRF, despite 55% of surveyed households being within the formal banking system.</p><b>Recommendations included:</b><ul><li>Focus WRF initiatives around warehouses used for MSP procurement.</li><li>Use CWC and State Warehousing Corporation facilities as procurement and service centres.</li><li>Improve assaying, sorting, grading and price discovery.</li><li>Link electronic warehouse receipts with e-NAM.</li><li>Develop farmer–corporate–bank structures for seasonal liquidity.</li></ul><small>This is a 2018 report estimate and survey observation—not a current Maharashtra market-size or adoption statistic.</small><a href="https://www.nabard.org/auth/writereaddata/tender/0301190011Maharashtra%27s%20Report.pdf" target="_blank" rel="noopener">NABARD Maharashtra report, page 127 ↗</a></div>
+      </div>
+    </section>
+
+    <section class="risk-section" id="risk">
+      <div class="section-wrap">
+        <div class="section-heading light-heading"><div><span class="eyebrow">08 / RISK & CONTROL</span><h2>Collateral is only as strong<br><em>as its controls.</em></h2></div><p>Stock-backed lending reduces reliance on immovable property but introduces risks specific to the commodity, warehouse, receipt and liquidation process.</p></div>
+        <div class="risk-table">
+          <div class="risk-row risk-head"><span>RISK</span><span>WHAT CAN GO WRONG</span><span>CONTROL / MITIGATION</span></div>
+          <div class="risk-row"><b>Market price volatility</b><p>Price falls reduce collateral cover and recovery value.</p><p>Apply conservative haircuts, frequent mark-to-market, margin calls and commodity/tenor limits.</p></div>
+          <div class="risk-row"><b>Quality deterioration</b><p>Moisture, infestation, contamination, shrinkage or expiry erodes value.</p><p>Independent assaying, periodic stock audits, pest control, insurance and quality-linked release controls.</p></div>
+          <div class="risk-row"><b>Warehouse / custody failure</b><p>Shortage, unauthorised movement, poor records or operator distress.</p><p>Use suitable registered warehouses, inspection, access controls, reconciliations and clear liability/insurance clauses.</p></div>
+          <div class="risk-row"><b>Receipt fraud / duplicate pledge</b><p>False records or competing claims undermine the lender’s security.</p><p>Verify eNWR through the repository, control pledge status and reconcile warehouse stock with receipt balances.</p></div>
+          <div class="risk-row"><b>Enforcement & liquidity</b><p>Legal disputes or thin markets delay or discount collateral realisation.</p><p>Pre-agreed enforcement documentation, eligible commodities, buyer networks and stress-tested liquidation plans.</p></div>
+          <div class="risk-row"><b>Industrial obsolescence</b><p>SKU ageing, custom specifications or discontinued products reduce resale value.</p><p>Track SKU/batch/age, define eligible inventory, monitor turnover and use tighter advance limits.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap calculator-section" id="calculator">
+      <div class="section-heading"><div><span class="eyebrow">09 / INTERACTIVE TOOL</span><h2>Estimate the borrowing<br><em>headroom in your stock.</em></h2></div><p>Use this simple calculator to see how a lender’s chosen advance rate affects potential finance against stored inventory.</p></div>
+      <div class="calculator-card">
+        <div class="calc-inputs">
+          <label>Quantity stored <div class="input-with-unit"><input type="number" id="qty" value="100" min="0" step="1"><span>MT</span></div></label>
+          <label>Indicative market value per MT <div class="input-with-unit"><span>₹</span><input type="number" id="price" value="25000" min="0" step="100"><span>/ MT</span></div></label>
+          <label>Illustrative advance rate <output id="ltvOutput">65%</output><input type="range" id="advanceRate" min="30" max="85" value="65" step="1"></label>
+          <div class="calc-disclaimer">The advance rate is an assumption you control—not an RBI-prescribed LTV or bank offer. Actual sanction depends on appraisal, eligible collateral and lender policy.</div>
+        </div>
+        <div class="calc-result"><span>ESTIMATED INVENTORY VALUE</span><strong id="inventoryValue">₹25,00,000</strong><div class="calc-divider"></div><span>ILLUSTRATIVE BORROWING HEADROOM</span><strong class="calc-highlight" id="loanValue">₹16,25,000</strong><small id="marginValue">35% margin / haircut: ₹8,75,000</small></div>
+      </div>
+    </section>
+
+    <section class="section-wrap audit-section">
+      <div class="audit-heading"><div><span class="eyebrow">RESEARCH QUALITY CHECK</span><h2>What we did <em>not</em> assume.</h2></div><p>Some figures in the original presentation have no traceable source in the deck. They are retained here as claims to validate—not presented as verified market outcomes.</p></div>
+      <div class="audit-list">
+        <details><summary>“10–25% price realisation uplift” and “50–70% LTV” <span>Slide 6</span></summary><p>Not used as national headline metrics. The uplift requires a study with geography, crop mix, comparison group and time period. No universal RBI-mandated LTV was found in the cited directions.</p></details>
+        <details><summary>“15–40% credit access gain”, “10–30 days” and “0.5–2.0 pp NPA reduction” <span>Slide 8</span></summary><p>Not used as verified outcomes. The deck does not supply a traceable study or methodology for these estimates.</p></details>
+        <details><summary>“50–75% typical LTV” <span>Slide 4</span></summary><p>Replaced with an explanation that actual margins/haircuts vary by commodity, price volatility, quality, storage, borrower and lender policy.</p></details>
+      </div>
+    </section>
+
+    <section class="sources-section" id="sources">
+      <div class="section-wrap">
+        <div class="section-heading"><div><span class="eyebrow">10 / SOURCES & TRACEABILITY</span><h2>Every important figure<br><em>should have a trail.</em></h2></div><p>Primary Indian sources are prioritised: RBI, WDRA/Department of Food & Public Distribution, Government of India, Parliament, NABARD and e-NAM. Data dates are shown alongside the figures.</p></div>
+        <div class="source-grid" id="sourceGrid"><div class="loading-state">Loading source register…</div></div>
+        <div class="source-note">This is an educational research resource, not a loan offer, legal opinion or investment recommendation. Always verify the current circular, scheme order, commodity eligibility and lender’s own terms before acting.</div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand brand-footer" href="#top"><span class="brand-mark">W</span><span>WAREHOUSE<br><b>FINANCE INDIA</b></span></a><p>Indian warehouse receipt finance<br><span>Research snapshot • 26 November 2026</span></p><a href="/admin">Manage data ↗</a></div></footer>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
